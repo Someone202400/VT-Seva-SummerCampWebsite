@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VT Seva Atlanta Summer Camp 2026</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ==========================================
+       Import Map - Maps Firebase import paths to CDN URLs
+       This lets us use the Firebase modular SDK without
+       a bundler like Webpack or Vite.
+       ========================================== -->
+  <script type="importmap">
+  {
+    "imports": {
+      "firebase/app": "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js",
+      "firebase/auth": "https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js",
+      "firebase/firestore": "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVBAR
+       ========================================== -->
+  <nav class="navbar">
+    <div class="container">
+      <!-- Replace this with official VT Seva logo image -->
+      <a href="#" class="logo">
+        <img src="VTLogo.png" alt="VT Seva Logo" class="logo-img" />
+      </a>
+
+      <!-- Hamburger button (visible on mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="home">
+    <!-- Floating decorative shapes for the animated background -->
+    <div class="hero-shapes">
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+    </div>
+    <div class="hero-content">
+      <h1>VT Seva Atlanta Summer Camp 2026</h1>
+      <p>
+        A fun-filled summer experience where kids learn, grow, and make
+        lasting friendships through sports, arts, STEM, and community service.
+      </p>
+      <a href="#contact" class="btn btn-primary">Register Interest</a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MISSION SECTION (3 Pillars)
+       ========================================== -->
+  <section class="section mission" id="mission">
+    <div class="container">
+      <h2 class="section-title">Our Mission</h2>
+      <p class="section-subtitle">
+        VT Seva is built on three core pillars that guide everything we do.
+      </p>
+
+      <div class="pillars-grid">
+
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128218;</div>
+          <h3>Education</h3>
+          <p>
+            We believe every child deserves access to quality learning. Our camp
+            provides engaging educational experiences that spark curiosity and a
+            love for learning through STEM, arts, and hands-on exploration.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">&#10084;&#65039;</div>
+          <h3>Health &amp; Wellness</h3>
+          <p>
+            Our program offers structured online classes designed to promote
+            learning, build confidence, and help students develop strong,
+            positive habits.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">&#127758;</div>
+          <h3>Community Service</h3>
+          <p>
+            We instill the value of giving back through age-appropriate service
+            projects that teach compassion, teamwork, and social responsibility.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROGRAMS SECTION (K-5 / 6-12)
+       ========================================== -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <h2 class="section-title">Camp Programs</h2>
+      <p class="section-subtitle">
+        Age-appropriate learning paths designed for every stage of development.
+      </p>
+
+      <div class="programs-grid">
+
+        <!-- Elementary Program (K-5) -->
+        <div class="program-card">
+          <h3>Elementary Program (Grades K&ndash;5)</h3>
+          <div class="program-meta">
+            <span>&#9200; 10 AM &ndash; 2 PM EST</span>
+            <span>&#128197; 6 classes / week</span>
+            <span>&#128197; 8 weeks</span>
+          </div>
+
+          <p><strong>Subjects:</strong></p>
+          <ul>
+            <li>Math (2 classes per week)</li>
+            <li>ELA &mdash; English Language Arts (2 classes per week)</li>
+            <li>Elementary Art (2 classes per week)</li>
+          </ul>
+
+          <p class="program-total"><strong>Total: 48 classes</strong> (8 weeks)</p>
+        </div>
+
+        <!-- Middle & High School Program (6-12) -->
+        <div class="program-card">
+          <h3>Middle &amp; High School (Grades 6&ndash;12)</h3>
+          <div class="program-meta">
+            <span>&#9200; 2 PM &ndash; 5 PM EST</span>
+            <span>&#128197; 6 classes / week</span>
+            <span>&#128197; 8 weeks</span>
+          </div>
+
+          <p><strong>Subjects:</strong></p>
+          <ul>
+            <li>Math (2 classes per week)</li>
+            <li>ELA &mdash; English Language Arts (2 classes per week)</li>
+            <li>Structural Design &amp; Autodesk Fusion (1 class per week)</li>
+            <li>Python (1 class per week)</li>
+          </ul>
+
+          <p class="program-total"><strong>Total: 48 classes</strong> (8 weeks)</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CAMP SCHEDULE SECTION (dates + timing)
+       ========================================== -->
+  <section class="section schedule" id="schedule">
+    <div class="container">
+      <h2 class="section-title">Camp Schedule 2026</h2>
+      <p class="section-subtitle">
+        Plan your summer with our structured weekly class schedule.
+      </p>
+
+      <!-- Camp date range highlighted banner -->
+      <div class="camp-dates-banner">
+        <span class="dates-icon">&#128197;</span>
+        <span class="dates-text">June 1st &ndash; July 24th, 2026</span>
+      </div>
+
+      <!-- Two-column schedule overview: Elementary vs Middle/High -->
+      <div class="schedule-overview">
+
+        <div class="schedule-block">
+          <h3>Elementary (K&ndash;5)</h3>
+          <p class="time">10 AM &ndash; 2 PM EST</p>
+          <p>6 classes per week &middot; 8 weeks &middot; 48 total classes</p>
+        </div>
+
+        <div class="schedule-block">
+          <h3>Middle &amp; High (6&ndash;12)</h3>
+          <p class="time">2 PM &ndash; 5 PM EST</p>
+          <p>6 classes per week &middot; 8 weeks &middot; 48 total classes</p>
+        </div>
+
+      </div>
+
+      <!-- One-time registration fee notice -->
+      <div class="fee-notice">
+        <span class="fee-icon">&#128176;</span>
+        <span><strong>One-time registration fee:</strong> $250 for all or any classes</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION (contact info + signup form)
+       ========================================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact &amp; Register</h2>
+      <p class="section-subtitle">
+        Have questions? Want to sign up? We'd love to hear from you.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- Contact details block -->
+        <div class="contact-details">
+          <h3>Get in Touch</h3>
+
+          <div class="contact-item">
+            <span class="contact-icon">&#9993;&#65039;</span>
+            <span>camp@vtseva.org</span>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">&#9742;&#65039;</span>
+            <span>(555) 123-4567</span>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">&#128205;</span>
+            <span>Atlanta, GA</span>
+          </div>
+        </div>
+
+        <!-- Signup form -->
+        <div class="form-wrapper">
+          <form id="signup-form" novalidate>
+
+            <div class="form-group">
+              <label for="name">Full Name <span class="required">*</span></label>
+              <input type="text" id="name" placeholder="Your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="phone" placeholder="(555) 123-4567" required />
+            </div>
+
+            <div class="form-group">
+              <label for="grade">Grade <span class="required">*</span></label>
+              <select id="grade" required>
+                <option value="">Select your grade</option>
+                <option value="K">Kindergarten</option>
+                <option value="1">1st Grade</option>
+                <option value="2">2nd Grade</option>
+                <option value="3">3rd Grade</option>
+                <option value="4">4th Grade</option>
+                <option value="5">5th Grade</option>
+                <option value="6">6th Grade</option>
+                <option value="7">7th Grade</option>
+                <option value="8">8th Grade</option>
+                <option value="9">9th Grade</option>
+                <option value="10">10th Grade</option>
+                <option value="11">11th Grade</option>
+                <option value="12">12th Grade</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message (optional)</label>
+              <textarea id="message" placeholder="Any questions or special requests?"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn">Submit</button>
+
+            <!-- Success / Error messages appear here -->
+            <div id="form-message" class="form-message"></div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 VT Seva Atlanta Summer Camp. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript (type="module" lets us use import/export) -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>

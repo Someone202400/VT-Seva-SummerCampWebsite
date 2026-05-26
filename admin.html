@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - VT Seva Atlanta Summer Camp</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="admin.css" />
+
+  <!-- ==========================================
+       Import Map - same Firebase CDN URLs
+       ========================================== -->
+  <script type="importmap">
+  {
+    "imports": {
+      "firebase/app": "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js",
+      "firebase/auth": "https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js",
+      "firebase/firestore": "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+       ADMIN NAVBAR
+       ========================================== -->
+  <nav class="navbar admin-navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <img src="VTLogo.png" alt="VT Seva Logo" class="logo-img" />
+      </a>
+      <div class="admin-nav-right">
+        <span id="admin-email-display" class="admin-email-text"></span>
+        <button id="logout-btn" class="btn btn-danger" style="padding: 8px 20px;">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       DASHBOARD CONTENT
+       ========================================== -->
+  <main class="admin-main">
+
+    <!-- Header -->
+    <div class="container">
+      <div class="admin-header">
+        <h1>Camp Signups</h1>
+        <div class="admin-stats">
+          <span class="stat-badge" id="submission-count">0 submissions</span>
+        </div>
+      </div>
+
+      <!-- Search bar -->
+      <div class="search-bar">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search by name, email, phone, or grade..."
+        />
+      </div>
+
+      <!-- Loading indicator -->
+      <div id="loading-indicator" class="loading-indicator">
+        Loading submissions...
+      </div>
+
+      <!-- Submissions table -->
+      <div class="table-wrapper">
+        <table class="submissions-table" id="submissions-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Grade</th>
+              <th>Message</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <!-- Rows are inserted here by admin.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Empty state (shown when no submissions exist) -->
+      <div id="empty-state" class="empty-state" style="display:none;">
+        <p>No submissions yet. Share the camp signup form with attendees!</p>
+      </div>
+
+      <!-- Auth error / access denied -->
+      <div id="auth-error" class="auth-error" style="display:none;">
+        <p>You do not have permission to view this page.</p>
+        <a href="login.html" class="btn btn-primary" style="margin-top:16px;">Go to Login</a>
+      </div>
+    </div>
+
+  </main>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

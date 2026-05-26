@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Firebase
+.firebase/
+.firebaserc
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+Microsoft VS Code/
+
+# Env files (if you add real Firebase credentials later)
+.env
+.env.local

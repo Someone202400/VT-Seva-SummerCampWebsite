@@ -83,6 +83,31 @@ img {
   padding: 80px 0;
 }
 
+/* ------------------------------------------
+   TIC Banner (Top Header)
+   ------------------------------------------ */
+.tic-banner {
+  background: var(--text);
+  color: #fff;
+  text-align: center;
+  font-size: 0.7rem;
+  padding: 4px 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1100;
+}
+
+.has-tic-banner .navbar { top: 25px; }
+.has-tic-banner .hero { padding-top: calc(120px + 25px); }
+@media (max-width: 768px) {
+  .has-tic-banner .nav-links { top: calc(64px + 25px); }
+}
+
 .section-title {
   font-size: 2rem;
   text-align: center;
